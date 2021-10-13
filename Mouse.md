@@ -33,3 +33,11 @@ mouse.isPressed(side='right')
 mouse.isPressed(side='middle')
 ```
 Returns **bool**
+## Wait
+Waiting for the (any) mouse button(s) to be clicked.
+```python
+mouse.wait(side=None)
+mouse.wait(side='left')
+mouse.wait(side=['right', 'middle'])
+```
+Returns **str** _(pressed button)_
