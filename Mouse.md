@@ -41,3 +41,15 @@ mouse.wait(side='left')
 mouse.wait(side=['right', 'middle'])
 ```
 Returns **str** _(pressed button)_
+## Block
+Lock mouse for clicking.
+```python
+mouse.block(timeout=0)
+```
+Returns **None**
+## Unblock
+Unlock mouse for clicking.
+```python
+mouse.unblock()
+```
+Returns **None**
