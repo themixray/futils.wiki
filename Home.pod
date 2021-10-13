@@ -1,2 +1,3 @@
 =head1 FUtils
-=head3 Just some funcs and utils.
+
+Just some funcs and utils.
