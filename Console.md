@@ -50,8 +50,13 @@ console.maximize()
 Returns **tuple** _(size of the console)_
 ## Title
 Title of the console.
+### Get title
 ```python
-print(console.title)
-console.title = 'title'
+console.title
 ```
 Returns **str** 
+### Set title
+```python
+console.title = title
+```
+Returns **None** 
