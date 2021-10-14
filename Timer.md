@@ -4,7 +4,7 @@ Initialization a timer.
 ```python
 timer(func, interval)
 ```
-Returns **thread**
+Returns **timer**
 ## Start
 Start the timer.
 ```python
