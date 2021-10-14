@@ -70,7 +70,6 @@ Move the console.
 console.move(x, y)
 ```
 Returns **None**
-**Aliases:** console, cnsl, cmd
 ## Resize
 Resize the console.
 ```python
