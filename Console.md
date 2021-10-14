@@ -29,3 +29,29 @@ Move the console.
 console.move(x, y)
 ```
 Returns **None**
+**Aliases:** console, cnsl, cmd
+## Resize
+Resize the console.
+```python
+console.resize(width, height)
+```
+Returns **None** 
+## Minimize
+Minimize the console.
+```python
+console.minimize()
+```
+Returns **tuple** _(size of the console)_
+## Maximize
+Maximize the console.
+```python
+console.maximize()
+```
+Returns **tuple** _(size of the console)_
+## Title
+Title of the console.
+```python
+print(console.title)
+console.title = 'title'
+```
+Returns **str** 
