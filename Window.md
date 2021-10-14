@@ -112,11 +112,10 @@ Returns **int**
 Interacting with the window with the mouse.
 ### Click
 Click on the window relative to its position.
+[About mouse click](https://github.com/themixray/futils/wiki/Mouse#click)
 ```python
 window.mouse.click(x, y, side='left')
 ```
-[About mouse click](https://github.com/themixray/futils/wiki/Mouse#click)
-
 Returns **int**
 ### Position
 Get the mouse position relative to the window position.
