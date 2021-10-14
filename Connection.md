@@ -17,8 +17,7 @@ Example of callback.
 ```python
 def callback(text):
     print(f'The client sent "{text}"')
-    return 'hello world' # Send a variable to the client
-                         # It can be a bool/int/string/bytes/list/dict
+    return (b'example', [25, {'hello world': True}, 2.01]) # Send a data to the client
 ```
 ### Stop
 Stop a server.
@@ -37,6 +36,5 @@ Returns **client**
 Send a data to the server.
 ```python
 connection.client.send(data)
-# It can be a bool/int/string/bytes/list/dict
 ```
-Returns **data** _(bool/int...)_
+Returns **data**
