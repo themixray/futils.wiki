@@ -37,7 +37,7 @@ youtube.video.download(on_progress_callback=lambda x: None,
                      output_path=None, filename=None, filename_prefix=None,
                      skip_existing=True, timeout=None, max_retries=0)
 ```
-### Search
+## Search
 Search videos at the youtube.
 ``` python
 youtube.search(text, limit=15)
